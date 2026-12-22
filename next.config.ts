@@ -9,6 +9,9 @@ const nextConfig: NextConfig = {
   },
   // Keep `next dev` from adding generated files to the repo.
   agentRules: false,
+  experimental: {
+    agentUpgrade: false,
+  },
 };
 
 export default nextConfig;
